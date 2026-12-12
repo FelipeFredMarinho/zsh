@@ -49,3 +49,9 @@ source $ZDOTDIR/zsh-prompts/prompt1
 source $ZDOTDIR/etc/zsh_highlighting
 source $ZDOTDIR/etc/functions.sh
 
+# Plugins
+source $ZDOTDIR/plugins/git-prompt.zsh/git-prompt.zsh
+source $ZDOTDIR/plugins/git-prompt.zsh/examples/multiline.zsh
+source $ZDOTDIR/plugins/zsh-uv-env/zsh-uv-env.plugin.zsh
+
+source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

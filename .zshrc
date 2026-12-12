@@ -44,9 +44,8 @@ zstyle ':completion:*:*:kill:*:processes' list-colors '=(#b) #([0-9]#)*=0=01;31'
 zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
 
 
-source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-source ~/.config/zsh/etc/zsh_aliases
-source ~/.config/zsh/zsh-prompts/prompt1
-source ~/.config/zsh/etc/zsh_highlighting
-source ~/.config/zsh/etc/functions.sh
+source $ZDOTDIR/etc/zsh_aliases
+source $ZDOTDIR/zsh-prompts/prompt1
+source $ZDOTDIR/etc/zsh_highlighting
+source $ZDOTDIR/etc/functions.sh
 

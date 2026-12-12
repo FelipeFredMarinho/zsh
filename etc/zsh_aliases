@@ -5,6 +5,7 @@ alias lr='ls -ARF --group-directories-first --color=auto'
 alias ll='ls -AlF --group-directories-first --color=auto'
 alias lt='ls -AltF --sort=time --group-directories-first --color=auto'
 alias grep='grep --colour=auto'
+alias fd='fdfind'
 
 # Confirm command
 alias cp='cp -i'

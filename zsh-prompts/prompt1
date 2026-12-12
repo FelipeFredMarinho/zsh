@@ -18,6 +18,7 @@ local arrow=$cyan" ➜ "$closeColor
 # Prompt vars
 local user=$green" %n"
 local caoz=$diamond$white"CaoZ"$diamond
+local workname=$white"$USER@felipem-nb"
 local machine=$green"%m:"
 local pwd=$magenta" %~/"
 
@@ -38,7 +39,7 @@ local date=$red" %D{%d/%m/%Y}"
 #"$pwd$arrow" "$closeColor
 
 PROMPT="
-"$date" "$caoz$green" [ "$time" ]"$skull"
+"$date" "$workname$green" [ "$time" ]
 "$pwd$arrow" "$closeColor
 
 #PROMPT="
